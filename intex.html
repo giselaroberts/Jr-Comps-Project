@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Music Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button id="start">Start Visualizer</button>
+<button id="upload">Upload Video</button>
+<canvas id="visualizer"></canvas>
+
+<!-- Background video behind canvas -->
+<video id="bgvideo" playsinline muted preload="metadata"
+       style="position:fixed; inset:0; width:100vw; height:100vh; object-fit:cover; z-index:-1; background:#000;">
+</video>
+
+<!-- Hidden file picker -->
+<input id="file" type="file" accept="video/*" hidden>
+
+<!-- Your script at the end so DOM elements exist -->
+<script src="script.js"></script>
+</body>
+</html>
